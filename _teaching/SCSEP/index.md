@@ -162,9 +162,11 @@ A ser postado em breve.
 - Trabalho complementar 01: Desenvolvimento de lista de pontos de supervisão de
   SE e de ligações DE-PARA entre painéis de proteção e controle e painéis de
   equipamentos externos da SE.
-  [Clique aqui para acessar o trabalho complementar 01](https://drive.google.com/drive/folders/1wLIEhjzLKXAUUFydwdEhR_Q0aeC_IVrp?usp=sharing).
+  [Clique aqui para acessar o trabalho complementar 01](https://drive.google.com/drive/folders/1wLIEhjzLKXAUUFydwdEhR_Q0aeC_IVrp?usp=sharing)
 - Trabalho complementar 02: Desenvolvimento de um sistema SCADA e de um
   simulador de protocolo de comunicação Modbus e DNP3.
+  [Clique aqui para acessar o trabalho complementar 02](https://drive.google.com/file/d/1Bz0CRrUffR2LOGuAfPTP5n7N1Ix4v-io/view?usp=drivesdk)
+  [Clique aqui para acessar o video explicativo do trabalho complementar 02](https://youtu.be/saJ1dIY3ckc)
 
 ## Estrutura da nota
 
